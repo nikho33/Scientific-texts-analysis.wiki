@@ -1,7 +1,6 @@
 # Welcome to the Scientific-texts-analysis wiki!
 
-
-The project aims to analyse scientific texts through machine learning and big data tools
+The project aims to analyse scientific texts through machine learning and big data tools.
   
 Using pyspark framework (https://spark.apache.org/docs/2.2.1/api/python/pyspark.html), we would like to cluster under classes a batch of scientific texts or papers. After clustering the texts by similarities, we would like also to name the classes according to the samples inside the class. 
 
